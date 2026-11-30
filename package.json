@@ -1,0 +1,10 @@
+{
+  "name": "calorie-tracker",
+  "private": true,
+  "type": "module",
+  "description": "Personal calorie tracker web app. Data stays on the device.",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "start": "python3 -m http.server 8765"
+  }
+}
